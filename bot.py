@@ -6,7 +6,7 @@ import speech_recognition as sr
 import random
 import os
 
-TOKEN = '8179970464:AAG6I8bD99ZnbdyjH2AUdSl2bsoS3LQbm9s'
+TOKEN = 'YOURTOKEN'
 bot = telebot.TeleBot(TOKEN)
 
 # Настройки записи
@@ -184,3 +184,4 @@ if __name__ == "__main__":
         bot.infinity_polling()
      except Exception as e:
         print(f"Произошла ошибка: {e}")
+
